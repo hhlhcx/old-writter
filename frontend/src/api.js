@@ -71,8 +71,15 @@ export async function getSettings() {
 export async function updateSettings(data) {
   return api('/settings', { method: 'PUT', body: JSON.stringify(data) });
 }
-export async function testConnection() {
-  return api('/settings/test-connection', { method: 'POST' });
+export async function testConnection(apiKey, baseUrl, model) {
+  const body = {};
+  if (apiKey) body.api_key = apiKey;
+  if (baseUrl) body.base_url = baseUrl;
+  if (model) body.model = model;
+  return api('/settings/test-connection', {
+    method: 'POST',
+    body: JSON.stringify(body),
+  });
 }
 export async function listModels() {
   return api('/settings/models');

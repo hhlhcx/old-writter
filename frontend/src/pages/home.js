@@ -1,6 +1,6 @@
 // ===== Home Page =====
 import { navigate, setCurrentPid, setCurrentChapter } from '../app.js';
-import { listProjects, createProject, deleteProject } from '../api.js';
+import { listProjects, createProject, updateProject, deleteProject } from '../api.js';
 
 let projects = [];
 let container;
@@ -46,6 +46,9 @@ function renderProjects() {
   }
   list.innerHTML = `<div class="project-grid">${projects.map(p => `
     <div class="card project-card" data-pid="${p.id}">
+      <div class="card-actions">
+        <button class="btn btn-sm btn-edit-project" data-pid="${p.id}">编辑</button>
+      </div>
       <div class="card-title">${esc(p.name)}</div>
       <div class="card-desc">${esc(p.outline || '无大纲')}</div>
       <div class="card-meta">
@@ -71,6 +74,16 @@ function renderProjects() {
       if (confirm(`确定删除项目 "${p?.name}"？此操作不可恢复。`)) {
         deleteProject(pid).then(() => loadProjects()).catch(e => alert('删除失败: ' + e.message));
       }
+    });
+  });
+
+  // Attach edit handlers
+  list.querySelectorAll('.btn-edit-project').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const pid = btn.dataset.pid;
+      const p = projects.find(x => x.id === pid);
+      if (p) showEditProjectModal(p);
     });
   });
 }
@@ -121,6 +134,50 @@ function showCreateModal() {
   });
   modal.querySelector('#new-name').focus();
   // Close on overlay click
+  modal.addEventListener('click', (e) => { if (e.target === modal) modal.remove(); });
+}
+
+function showEditProjectModal(p) {
+  const modal = document.createElement('div');
+  modal.className = 'modal-overlay';
+  modal.innerHTML = `
+    <div class="modal">
+      <h2>编辑项目</h2>
+      <div class="form-group">
+        <label>项目名称</label>
+        <input id="edit-name" value="${esc(p.name)}">
+      </div>
+      <div class="form-group">
+        <label>故事大纲</label>
+        <textarea id="edit-outline" rows="4">${esc(p.outline || '')}</textarea>
+      </div>
+      <div class="form-group">
+        <label>章节数量</label>
+        <input id="edit-chapters" type="number" min="1" max="50" value="${p.chapters}">
+      </div>
+      <div class="modal-actions">
+        <button class="btn" id="modal-cancel">取消</button>
+        <button class="btn btn-primary" id="modal-confirm">保存</button>
+      </div>
+    </div>
+  `;
+  document.body.appendChild(modal);
+
+  modal.querySelector('#modal-cancel').addEventListener('click', () => modal.remove());
+  modal.querySelector('#modal-confirm').addEventListener('click', async () => {
+    const name = modal.querySelector('#edit-name').value.trim();
+    const outline = modal.querySelector('#edit-outline').value.trim();
+    const chapters = parseInt(modal.querySelector('#edit-chapters').value) || 5;
+    if (!name) return alert('请输入项目名称');
+    try {
+      await updateProject(p.id, { name, outline, chapters });
+      modal.remove();
+      loadProjects();
+    } catch (e) {
+      alert('保存失败: ' + e.message);
+    }
+  });
+  modal.querySelector('#edit-name').focus();
   modal.addEventListener('click', (e) => { if (e.target === modal) modal.remove(); });
 }
 

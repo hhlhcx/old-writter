@@ -6,11 +6,13 @@ from fastapi import FastAPI, HTTPException
 from fastapi.responses import StreamingResponse, FileResponse
 from fastapi.middleware.cors import CORSMiddleware
 
+from openai import OpenAI
+
 from backend.models.data import (
     ProjectCreate, ProjectUpdate, ProjectResponse,
     CharacterCreate, CharacterUpdate, CharacterResponse, CharacterStateResponse,
     GenerateRequest, ChapterResponse, ChapterListItem,
-    SettingsUpdate, SettingsResponse,
+    SettingsUpdate, SettingsResponse, TestConnectionRequest,
     TemplateExtractRequest, TemplateCreateRequest, FromTemplateRequest,
     CharacterGroupCreate, CharacterGroupUpdate, PlanRequest,
 )
@@ -115,7 +117,7 @@ def update_character(pid: str, cid: str, body: CharacterUpdate):
         raise HTTPException(404, "Project not found")
     try:
         return character_store.update_character(
-            cid, name=body.name, background=body.background
+            cid, name=body.name, role=body.role, background=body.background
         )
     except FileNotFoundError:
         raise HTTPException(404, "Character not found")
@@ -432,6 +434,7 @@ def update_settings(body: SettingsUpdate):
         settings.base_url = body.base_url
     if body.mode_models is not None:
         settings.mode_models = body.mode_models
+    settings.persist()
     return {
         "api_key_set": bool(settings.api_key),
         "model": settings.model,
@@ -443,22 +446,26 @@ def update_settings(body: SettingsUpdate):
 
 
 @app.post("/settings/test-connection")
-def test_connection():
-    if not settings.api_key:
+def test_connection(body: TestConnectionRequest = None):
+    api_key = (body.api_key if body and body.api_key is not None else None) or settings.api_key
+    base_url = (body.base_url if body and body.base_url is not None else None) or settings.base_url
+    model = (body.model if body and body.model is not None else None) or settings.model
+
+    if not api_key:
         raise HTTPException(400, "未设置 API Key")
     try:
-        from backend.llm.client import get_llm_client
-        client = get_llm_client()
+        client = OpenAI(api_key=api_key, base_url=base_url)
         resp = client.chat.completions.create(
-            model=settings.model,
+            model=model,
             messages=[{"role": "user", "content": "Hi"}],
-            max_tokens=5,
         )
+        msg = resp.choices[0].message if resp.choices else None
+        preview = (msg.content or getattr(msg, 'reasoning_content', None) or "(empty)")[:80] if msg else "(empty)"
         return {
             "ok": True,
-            "model": settings.model,
-            "base_url": settings.base_url,
-            "response_preview": resp.choices[0].message.content[:50] if resp.choices else "",
+            "model": model,
+            "base_url": base_url,
+            "response_preview": preview,
         }
     except Exception as e:
         return {"ok": False, "error": str(e)}
@@ -655,4 +662,4 @@ async def serve_static(path: str):
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run("backend.server:app", host="0.0.0.0", port=settings.port, reload=True)
+    uvicorn.run("backend.server:app", host="0.0.0.0", port=settings.port, reload=True, reload_dirs=["backend"])

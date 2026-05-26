@@ -117,8 +117,10 @@ input[type="password"] { letter-spacing: 2px; }
 .page-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
 .page-header h2 { font-size: 22px; }
 .project-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
-.project-grid .card { cursor: pointer; }
+.project-grid .card { cursor: pointer; position: relative; }
 .project-card .chapter-badge { background: var(--primary-dim); color: var(--primary); padding: 2px 8px; border-radius: 10px; font-size: 11px; }
+.card-actions { position: absolute; top: 12px; right: 12px; display: none; gap: 4px; z-index: 1; }
+.project-card:hover .card-actions { display: flex; }
 .empty-state { text-align: center; padding: 60px 20px; color: var(--text-dim); }
 .empty-state p { margin-bottom: 16px; font-size: 15px; }
 
@@ -157,6 +159,29 @@ input[type="password"] { letter-spacing: 2px; }
 }
 .scene-list li:hover { background: var(--surface-2); color: var(--text); }
 .scene-list li.active { background: var(--primary-dim); color: var(--primary); }
+
+/* Character State Panel */
+.char-state-card {
+  background: var(--surface-2); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 10px; margin-bottom: 8px;
+}
+.char-state-header {
+  display: flex; align-items: center; gap: 8px; margin-bottom: 8px;
+  padding-bottom: 6px; border-bottom: 1px solid var(--border);
+}
+.char-state-name { font-weight: 600; font-size: 14px; }
+.char-state-row { margin-bottom: 6px; }
+.char-state-row:last-child { margin-bottom: 0; }
+.char-state-label {
+  display: block; font-size: 10px; color: var(--text-dim);
+  text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 2px;
+}
+.char-state-memories { font-size: 11px; }
+.state-item-memory {
+  font-size: 11px; color: var(--text-secondary); padding: 2px 0;
+  border-bottom: 1px dotted var(--border);
+}
+.state-item-memory:last-child { border-bottom: none; }
 
 /* ===== Progress Bar ===== */
 .progress-container { display: none; margin-bottom: 8px; }
@@ -219,6 +244,17 @@ input[type="password"] { letter-spacing: 2px; }
 .test-result-card.error .test-result-title { color: var(--error); }
 .test-result-detail { font-size: 12px; color: var(--text-secondary); margin-top: 2px; word-break: break-all; }
 
+/* Model List */
+.model-list-panel { margin-top: 12px; }
+.model-list-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 6px; }
+.model-list-item {
+  display: flex; align-items: center; gap: 8px; padding: 6px 10px;
+  background: var(--surface-2); border: 1px solid var(--border);
+  border-radius: var(--radius-sm); font-size: 12px;
+}
+.model-list-id { color: var(--primary); font-family: monospace; font-weight: 600; }
+.model-list-name { color: var(--text-secondary); }
+
 /* ===== Char State Viewer (Editor right panel) ===== */
 .state-item { margin-bottom: 8px; padding: 8px; background: var(--surface-2); border-radius: var(--radius-sm); }
 .state-item-name { font-size: 13px; font-weight: 600; color: var(--primary); }
@@ -238,6 +274,14 @@ input[type="password"] { letter-spacing: 2px; }
 .tmpl-char-memories { margin-top: 6px; }
 .tmpl-char-name-input { padding: 4px 8px; font-size: 13px; background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius-sm); color: var(--text); }
 .tmpl-char-role-select { padding: 4px 8px; font-size: 12px; background: var(--surface-2); border: 1px solid var(--border); border-radius: var(--radius-sm); color: var(--text); }
+
+/* File Drop Zone */
+.file-drop-zone {
+  border: 2px dashed var(--border); border-radius: var(--radius); padding: 32px;
+  text-align: center; cursor: pointer; transition: all var(--transition);
+}
+.file-drop-zone:hover, .file-drop-zone.dragover { border-color: var(--primary); background: var(--primary-dim); }
+.file-drop-content p { margin: 8px 0 0 0; color: var(--text-secondary); font-size: 14px; }
 
 /* ===== Mode Models Grid ===== */
 .mode-models-grid { display: flex; gap: 24px; flex-wrap: wrap; }

@@ -91,7 +91,7 @@ def get_character(char_id: str) -> dict:
 def update_character(char_id: str, **kwargs) -> dict:
     data = _load(char_id)
     for k, v in kwargs.items():
-        if v is not None and k in ("name", "background"):
+        if v is not None and k in ("name", "role", "background"):
             data[k] = v
     _save(char_id, data)
     return data

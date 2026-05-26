@@ -49,6 +49,7 @@ class CharacterCreate(BaseModel):
 
 class CharacterUpdate(BaseModel):
     name: Optional[str] = None
+    role: Optional[str] = Field(default=None, pattern="^(main|supporting)$")
     background: Optional[str] = None
     config: Optional[dict] = None
 
@@ -58,7 +59,7 @@ class CharacterResponse(BaseModel):
     name: str
     role: str
     background: str
-    config: dict
+    config: dict = {}
     created_at: str
 
 
@@ -134,6 +135,12 @@ class SettingsUpdate(BaseModel):
     model: Optional[str] = None
     base_url: Optional[str] = None
     mode_models: Optional[dict] = None
+
+
+class TestConnectionRequest(BaseModel):
+    api_key: Optional[str] = None
+    base_url: Optional[str] = None
+    model: Optional[str] = None
 
 
 class ModelPreset(BaseModel):

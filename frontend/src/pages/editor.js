@@ -2,7 +2,7 @@
 import { getCurrentPid, getCurrentChapter, setCurrentChapter } from '../app.js';
 import { getProject, getChapter, listChapters, generateChapter,
          listCharacters, listCharacterGroups, createCharacterGroup, deleteCharacterGroup,
-         planScene } from '../api.js';
+         getCharacter, planScene } from '../api.js';
 
 let pid, project, chapters;
 let isGenerating = false;
@@ -106,6 +106,7 @@ async function loadProject() {
     updateCharCount();
     renderSceneList();
     loadChapterContent();
+    loadCharacterStates();
   } catch (e) {
     document.getElementById('editor-content').textContent = '加载项目失败: ' + e.message;
   }
@@ -151,6 +152,70 @@ async function renderSceneList() {
   } catch {
     list.innerHTML = '<li class="text-dim">暂无场景</li>';
   }
+}
+
+async function loadCharacterStates() {
+  const panel = document.getElementById('char-states');
+  if (!allCharacters.length) {
+    panel.innerHTML = '<div class="text-dim">暂无角色</div>';
+    return;
+  }
+  panel.innerHTML = '<div class="text-dim">加载中...</div>';
+  try {
+    const states = await Promise.all(allCharacters.map(c => getCharacter(pid, c.id)));
+    panel.innerHTML = states.map(s => renderCharState(s)).join('');
+  } catch {
+    panel.innerHTML = '<div class="text-dim">加载角色状态失败</div>';
+  }
+}
+
+function renderCharState(s) {
+  const isMain = s.role === 'main';
+  const emotions = s.emotions || {};
+  const memory = s.memory || {};
+  const relationships = s.relationships || {};
+  const goals = s.goals || {};
+  const arc = s.arc || {};
+
+  return `
+    <div class="char-state-card">
+      <div class="char-state-header">
+        <span class="char-state-name">${esc(s.name)}</span>
+        <span class="char-role-badge ${isMain ? 'main' : ''}">${isMain ? '主角' : '配角'}</span>
+      </div>
+      ${emotions.current ? `
+        <div class="char-state-row">
+          <span class="char-state-label">情绪</span>
+          <span class="emotion-tag">${esc(emotions.current)}</span>
+          ${emotions.intensity != null ? `<span class="text-dim" style="font-size:11px;">强度: ${Math.round(emotions.intensity * 100)}%</span>` : ''}
+        </div>` : ''}
+      ${s.current_mood && s.current_mood !== emotions.current ? `
+        <div class="char-state-row">
+          <span class="char-state-label">心境</span>
+          <span class="text-dim">${esc(s.current_mood)}</span>
+        </div>` : ''}
+      ${goals.short_term || goals.long_term ? `
+        <div class="char-state-row">
+          <span class="char-state-label">目标</span>
+          <span style="font-size:12px;">${esc(goals.short_term || goals.long_term || '')}</span>
+        </div>` : ''}
+      ${memory.short_term?.length ? `
+        <div class="char-state-row">
+          <span class="char-state-label">近期记忆</span>
+          <div class="char-state-memories">${memory.short_term.slice(-3).map(m => `<div class="state-item-memory">${esc(typeof m === 'string' ? m : m.content || '')}</div>`).join('')}</div>
+        </div>` : ''}
+      ${isMain && Object.keys(relationships).length ? `
+        <div class="char-state-row">
+          <span class="char-state-label">关系</span>
+          <div style="font-size:12px;">${Object.entries(relationships).slice(0, 3).map(([k, v]) => `<span class="text-dim">${esc(k)}:</span> ${esc(typeof v === 'string' ? v : '')}`).join('<br>')}</div>
+        </div>` : ''}
+      ${arc.phase ? `
+        <div class="char-state-row">
+          <span class="char-state-label">弧光</span>
+          <span style="font-size:12px;">${esc(arc.phase)}${arc.development ? ` · ${esc(arc.development)}` : ''}</span>
+        </div>` : ''}
+    </div>
+  `;
 }
 
 function startGeneration() {
@@ -213,6 +278,7 @@ function startGeneration() {
       }
       setTimeout(() => progressContainer.classList.remove('active'), 3000);
       loadChapterContent();
+      loadCharacterStates();
     },
     onError(msg) {
       progressLabel.textContent = `错误: ${msg}`;

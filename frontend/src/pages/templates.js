@@ -109,13 +109,21 @@ function showImportModal() {
     <div class="modal" style="min-width:600px;">
       <h2>导入小说</h2>
       <div class="form-group">
-        <label>粘贴小说文本</label>
-        <textarea id="import-text" placeholder="将小说文本粘贴到这里..." rows="10"></textarea>
+        <label>选择小说文件（.txt）</label>
+        <div class="file-drop-zone" id="file-drop-zone">
+          <input type="file" id="import-file-input" accept=".txt,.md,text/plain" style="display:none;">
+          <div class="file-drop-content">
+            <span style="font-size:32px;">&#128196;</span>
+            <p id="file-drop-text">点击选择文件，或将文件拖拽到此处</p>
+            <p class="text-dim" style="font-size:11px;">支持 .txt 文件</p>
+          </div>
+        </div>
+        <div id="file-preview" style="display:none;margin-top:8px;"></div>
       </div>
       <div id="extract-preview"></div>
       <div class="modal-actions">
         <button class="btn" id="modal-cancel">取消</button>
-        <button class="btn btn-primary" id="btn-extract">解析角色</button>
+        <button class="btn btn-primary" id="btn-extract" disabled>解析角色</button>
         <button class="btn btn-primary" id="btn-save-template" style="display:none;">保存为模板</button>
       </div>
     </div>
@@ -125,25 +133,68 @@ function showImportModal() {
   let extractedChars = [];
   let extractedChapters = [];
   let sourcePreview = '';
+  let fileText = '';
+
+  const fileInput = modal.querySelector('#import-file-input');
+  const dropZone = modal.querySelector('#file-drop-zone');
+  const dropText = modal.querySelector('#file-drop-text');
+  const filePreview = modal.querySelector('#file-preview');
+  const btnExtract = modal.querySelector('#btn-extract');
+
+  function handleFile(file) {
+    if (!file) return;
+    if (!file.name.endsWith('.txt') && !file.name.endsWith('.md') && file.type && !file.type.startsWith('text/')) {
+      alert('请选择 .txt 文本文件');
+      return;
+    }
+    dropText.textContent = `读取中: ${file.name}...`;
+    const reader = new FileReader();
+    reader.onload = () => {
+      fileText = reader.result;
+      dropZone.style.display = 'none';
+      filePreview.style.display = 'block';
+      const sizeKB = (file.size / 1024).toFixed(1);
+      filePreview.innerHTML = `
+        <div class="test-result-card success">
+          <div class="test-result-title">已加载: ${esc(file.name)} (${sizeKB} KB)</div>
+          <div class="test-result-detail" style="max-height:120px;overflow-y:auto;white-space:pre-wrap;font-size:11px;">${esc(fileText.substring(0, 500))}${fileText.length > 500 ? '\n...' : ''}</div>
+        </div>
+      `;
+      btnExtract.disabled = false;
+    };
+    reader.onerror = () => { alert('读取文件失败'); };
+    reader.readAsText(file);
+  }
+
+  dropZone.addEventListener('click', () => fileInput.click());
+  dropZone.addEventListener('dragover', (e) => { e.preventDefault(); dropZone.classList.add('dragover'); });
+  dropZone.addEventListener('dragleave', () => { dropZone.classList.remove('dragover'); });
+  dropZone.addEventListener('drop', (e) => {
+    e.preventDefault();
+    dropZone.classList.remove('dragover');
+    const file = e.dataTransfer.files[0];
+    handleFile(file);
+  });
+  fileInput.addEventListener('change', () => {
+    handleFile(fileInput.files[0]);
+  });
 
   modal.querySelector('#modal-cancel').addEventListener('click', () => modal.remove());
-  modal.querySelector('#btn-extract').addEventListener('click', async () => {
-    const text = modal.querySelector('#import-text').value.trim();
-    if (!text) return alert('请粘贴小说文本');
-    const btn = modal.querySelector('#btn-extract');
-    btn.disabled = true;
-    btn.textContent = '解析中...';
+  btnExtract.addEventListener('click', async () => {
+    if (!fileText) return alert('请先选择文件');
+    btnExtract.disabled = true;
+    btnExtract.textContent = '解析中...';
     const preview = modal.querySelector('#extract-preview');
 
     try {
-      const result = await extractCharacters(text);
+      const result = await extractCharacters(fileText);
       extractedChars = result.characters || [];
       extractedChapters = result.chapters || [];
       sourcePreview = result.source_preview || '';
       if (!extractedChars.length) {
         preview.innerHTML = '<div class="test-result-card error" style="margin-top:12px;"><div class="test-result-title">未识别到角色</div></div>';
-        btn.disabled = false;
-        btn.textContent = '解析角色';
+        btnExtract.disabled = false;
+        btnExtract.textContent = '解析角色';
         return;
       }
       preview.innerHTML = `
@@ -167,17 +218,16 @@ function showImportModal() {
         </div>
       `;
       modal.querySelector('#btn-save-template').style.display = '';
-      btn.textContent = '重新解析';
-      btn.disabled = false;
+      btnExtract.textContent = '重新解析';
+      btnExtract.disabled = false;
     } catch (e) {
       preview.innerHTML = `<div class="test-result-card error" style="margin-top:12px;"><div class="test-result-title">解析失败</div><div class="test-result-detail">${esc(e.message)}</div></div>`;
-      btn.disabled = false;
-      btn.textContent = '解析角色';
+      btnExtract.disabled = false;
+      btnExtract.textContent = '解析角色';
     }
   });
 
   modal.querySelector('#btn-save-template').addEventListener('click', async () => {
-    // Apply any name/role edits from preview
     modal.querySelectorAll('.tmpl-char-name-input').forEach(inp => {
       const idx = parseInt(inp.dataset.idx);
       if (extractedChars[idx]) extractedChars[idx].name = inp.value.trim();
@@ -198,7 +248,6 @@ function showImportModal() {
     }
   });
 
-  modal.querySelector('#import-text').focus();
   modal.addEventListener('click', (e) => { if (e.target === modal) modal.remove(); });
 }
 

@@ -1,6 +1,6 @@
 // ===== Characters Page =====
 import { getCurrentPid, setCurrentPid } from '../app.js';
-import { listCharacters, addCharacter, deleteCharacter, getProject, listProjects, listTemplates, importFromTemplate } from '../api.js';
+import { listCharacters, addCharacter, updateCharacter, deleteCharacter, getProject, listProjects, listTemplates, importFromTemplate } from '../api.js';
 
 let pid = null;
 let characters = [];
@@ -79,6 +79,16 @@ function renderCharacters() {
   }
   list.innerHTML = `<div class="char-grid">${characters.map(c => renderCharCard(c)).join('')}</div>`;
 
+  // Attach edit handlers
+  list.querySelectorAll('.btn-edit-char').forEach(el => {
+    el.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const cid = el.dataset.cid;
+      const c = characters.find(x => x.id === cid);
+      if (c) showEditModal(c);
+    });
+  });
+
   // Attach delete handlers
   list.querySelectorAll('.btn-delete-char').forEach(el => {
     el.addEventListener('click', async (e) => {
@@ -103,6 +113,7 @@ function renderCharCard(c) {
   return `
     <div class="card char-card">
       <div class="char-card-actions">
+        <button class="btn btn-sm btn-edit-char" data-cid="${c.id}">编辑</button>
         <button class="btn btn-sm btn-danger btn-delete-char" data-cid="${c.id}">删除</button>
       </div>
       <div class="char-card-header">
@@ -110,7 +121,7 @@ function renderCharCard(c) {
         <div class="char-info">
           <div class="char-name">${esc(c.name)}</div>
           <span class="char-role-badge ${isMain ? 'main' : ''}">${isMain ? '主角' : '配角'}</span>
-          <div class="char-detail">${esc(c.personality?.substring(0, 40) || c.background?.substring(0, 40) || '')}</div>
+          <div class="char-detail">${esc((c.personality?.traits || []).join('、') || c.background?.substring(0, 40) || '')}</div>
         </div>
       </div>
       ${emotions ? `<div class="char-emotions"><span class="emotion-tag">${esc(emotions)}</span></div>` : ''}
@@ -164,6 +175,53 @@ function showAddModal() {
     }
   });
   modal.querySelector('#new-char-name').focus();
+  modal.addEventListener('click', (e) => { if (e.target === modal) modal.remove(); });
+}
+
+function showEditModal(c) {
+  const modal = document.createElement('div');
+  modal.className = 'modal-overlay';
+  modal.innerHTML = `
+    <div class="modal">
+      <h2>编辑角色</h2>
+      <div class="form-group">
+        <label>角色名称</label>
+        <input id="edit-char-name" value="${esc(c.name)}">
+      </div>
+      <div class="form-group">
+        <label>角色类型</label>
+        <select id="edit-char-role">
+          <option value="main" ${c.role === 'main' ? 'selected' : ''}>主角</option>
+          <option value="supporting" ${c.role === 'supporting' ? 'selected' : ''}>配角</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>角色背景</label>
+        <textarea id="edit-char-bg" rows="4">${esc(c.background || '')}</textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn" id="modal-cancel">取消</button>
+        <button class="btn btn-primary" id="modal-confirm">保存</button>
+      </div>
+    </div>
+  `;
+  document.body.appendChild(modal);
+
+  modal.querySelector('#modal-cancel').addEventListener('click', () => modal.remove());
+  modal.querySelector('#modal-confirm').addEventListener('click', async () => {
+    const name = modal.querySelector('#edit-char-name').value.trim();
+    const role = modal.querySelector('#edit-char-role').value;
+    const background = modal.querySelector('#edit-char-bg').value.trim();
+    if (!name) return alert('请输入角色名称');
+    try {
+      await updateCharacter(pid, c.id, { name, role, background });
+      modal.remove();
+      loadData();
+    } catch (e) {
+      alert('保存失败: ' + e.message);
+    }
+  });
+  modal.querySelector('#edit-char-name').focus();
   modal.addEventListener('click', (e) => { if (e.target === modal) modal.remove(); });
 }
 

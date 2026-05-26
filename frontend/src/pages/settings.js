@@ -2,13 +2,15 @@
 import { getSettings, updateSettings, testConnection as apiTestConnection, listModels } from '../api.js';
 
 let container;
-let allModels = []; // merged: presets + API-fetched
+let presetModels = [];  // from settings.model_presets — always available for dropdowns
+let allModels = [];     // from API fetch only — shown in model list panel
 let currentModeModels = {};
 
 const MODE_DEFS = [
   { id: 'pattern_detection', label: '章节检测', group: 'extraction' },
   { id: 'extraction', label: '角色提取', group: 'extraction' },
   { id: 'merge', label: '角色合并', group: 'extraction' },
+  { id: 'author', label: '剧情策划', group: 'writing' },
   { id: 'director', label: '场景导演', group: 'writing' },
   { id: 'character', label: '角色扮演', group: 'writing' },
   { id: 'intent', label: '角色意图', group: 'writing' },
@@ -17,6 +19,17 @@ const MODE_DEFS = [
   { id: 'narrator', label: '叙事写作', group: 'writing' },
   { id: 'editor', label: '编辑润色', group: 'writing' },
 ];
+
+function dropdownModels() {
+  // Merge presets + API models for dropdown options (deduplicate by id)
+  const seen = new Set();
+  const merged = [];
+  for (const m of allModels) { seen.add(m.id); merged.push(m); }
+  for (const m of presetModels) {
+    if (!seen.has(m.id)) { seen.add(m.id); merged.push(m); }
+  }
+  return merged;
+}
 
 export function render() {
   container = document.createElement('div');
@@ -70,6 +83,7 @@ export function render() {
 
       <div id="settings-message" class="mt-16"></div>
       <div id="test-result" class="test-result hidden"></div>
+      <div id="model-list-panel" class="model-list-panel hidden"></div>
     </div>
   `;
   document.getElementById('content').innerHTML = '';
@@ -96,7 +110,10 @@ export function mount() {
   });
 }
 
-export function unmount() {}
+export function unmount() {
+  presetModels = [];
+  allModels = [];
+}
 
 async function loadSettings() {
   try {
@@ -110,33 +127,52 @@ async function loadSettings() {
     document.getElementById('set-model').value = s.model || '';
     document.getElementById('current-model').textContent = s.model || '-';
 
-    // Build model options from presets
-    allModels = [];
+    // Store presets separately from API-fetched models
+    presetModels = [];
     if (s.model_presets) {
       for (const group of s.model_presets) {
         for (const m of group.models) {
-          allModels.push(m);
+          presetModels.push(m);
         }
       }
     }
 
-    // Model preset dropdown
-    renderModelPresetDropdown('set-model-preset', s.model, s.model_presets || []);
+    // Global dropdown: use API-fetched models if available, otherwise presets
+    const dropdownSource = allModels.length ? dropdownModels() : (s.model_presets || []);
+    renderModelPresetDropdown('set-model-preset', s.model, dropdownSource);
 
-    // Mode models
     currentModeModels = s.mode_models || {};
     renderModeModelsGrid(currentModeModels);
 
     document.getElementById('set-base-url').value = s.base_url || '';
+
+    // Refresh model list panel if we have API models
+    if (allModels.length) renderModelList();
   } catch (e) {
     showMessage('加载设置失败: ' + e.message, 'err');
   }
 }
 
-function renderModelPresetDropdown(selectId, selectedModel, presets) {
+function renderModelPresetDropdown(selectId, selectedModel, models) {
   const select = document.getElementById(selectId);
-  select.innerHTML = '<option value="">-- 选择预设模型 --</option>';
-  for (const group of presets) {
+  select.innerHTML = '<option value="">-- 选择模型 --</option>';
+
+  if (!models || !models.length) return;
+
+  // Flat list: [{id, name}, ...] from API fetch
+  if (models[0].id !== undefined && models[0].provider === undefined) {
+    for (const m of models) {
+      const opt = document.createElement('option');
+      opt.value = m.id;
+      opt.textContent = m.name || m.id;
+      if (m.id === selectedModel) opt.selected = true;
+      select.appendChild(opt);
+    }
+    return;
+  }
+
+  // Grouped list: [{provider, models}, ...] from presets
+  for (const group of models) {
     const optgroup = document.createElement('optgroup');
     optgroup.label = group.provider;
     for (const m of group.models) {
@@ -153,6 +189,8 @@ function renderModelPresetDropdown(selectId, selectedModel, presets) {
 function renderModeModelsGrid(modeModels) {
   const grid = document.getElementById('mode-models-grid');
   if (!grid) return;
+
+  const models = dropdownModels();
 
   const groups = {
     extraction: { label: '角色提取', modes: [] },
@@ -172,7 +210,7 @@ function renderModeModelsGrid(modeModels) {
           <label class="mode-label">${mode.label}</label>
           <select class="mode-select-input" data-mode="${mode.id}">
             <option value="">全局默认</option>
-            ${allModels.map(m => `<option value="${m.id}" ${m.id === current ? 'selected' : ''}>${m.id}</option>`).join('')}
+            ${models.map(m => `<option value="${m.id}" ${m.id === current ? 'selected' : ''}>${m.id}</option>`).join('')}
           </select>
         </div>
       `;
@@ -182,6 +220,29 @@ function renderModeModelsGrid(modeModels) {
   grid.innerHTML = html;
 }
 
+function renderModelList(note) {
+  const panel = document.getElementById('model-list-panel');
+  if (!panel) return;
+
+  if (!allModels.length) {
+    panel.classList.add('hidden');
+    return;
+  }
+
+  panel.classList.remove('hidden');
+  const subtitle = note
+    ? `<span class="text-dim" style="font-weight:normal;font-size:12px;">${allModels.length} 个（${note}）</span>`
+    : `<span class="text-dim" style="font-weight:normal;font-size:12px;">${allModels.length} 个</span>`;
+  panel.innerHTML = `
+    <div class="settings-group">
+      <h3>API 可用模型列表 ${subtitle}</h3>
+      <div class="model-list-grid">
+        ${allModels.map(m => `<div class="model-list-item"><span class="model-list-id">${esc(m.id)}</span><span class="model-list-name">${esc(m.name || m.id)}</span></div>`).join('')}
+      </div>
+    </div>
+  `;
+}
+
 async function fetchModels() {
   const btn = document.getElementById('btn-fetch-models');
   btn.disabled = true;
@@ -189,19 +250,15 @@ async function fetchModels() {
   try {
     const data = await listModels();
     if (data.models && data.models.length) {
-      // Merge with presets (deduplicate by id)
-      const existingIds = new Set(allModels.map(m => m.id));
-      for (const m of data.models) {
-        if (!existingIds.has(m.id)) {
-          allModels.push(m);
-        }
-      }
-      // Re-render mode grids with new models
-      collectModeModels(); // save current selections
+      allModels = data.models;
+      renderModelPresetDropdown('set-model-preset', document.getElementById('set-model').value, allModels);
       renderModeModelsGrid(currentModeModels);
+      renderModelList();
       showMessage(`获取到 ${data.models.length} 个模型`, 'ok');
     } else {
-      showMessage(data.note || 'API 未返回模型列表，使用预设模型', 'dim');
+      allModels = [];
+      renderModelList();
+      showMessage(data.note || 'API 未返回模型列表', 'dim');
     }
   } catch (e) {
     showMessage('获取模型失败: ' + e.message, 'err');
@@ -253,8 +310,12 @@ async function testConnection() {
   msg.className = 'mt-16 text-dim';
   result.classList.add('hidden');
 
+  const apiKey = document.getElementById('set-api-key').value.trim();
+  const baseUrl = document.getElementById('set-base-url').value.trim();
+  const model = document.getElementById('set-model').value.trim();
+
   try {
-    const data = await apiTestConnection();
+    const data = await apiTestConnection(apiKey, baseUrl, model);
 
     if (data.ok) {
       msg.textContent = '连接成功';
@@ -288,4 +349,11 @@ function showMessage(text, type) {
   const el = document.getElementById('settings-message');
   el.textContent = text;
   el.className = 'mt-16 settings-status ' + (type || '');
+}
+
+function esc(s) {
+  if (!s) return '';
+  const d = document.createElement('div');
+  d.textContent = s;
+  return d.innerHTML;
 }
