@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(pip install *)",
+      "Bash(rm -rf data/projects/* data/characters/*)",
+      "Bash(taskkill //F //PID 62980)",
+      "Bash(pkill -f \"uvicorn\")",
+      "Bash(python -c ' *)",
+      "Bash(taskkill //F //IM python.exe)"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "dbe852f45273",
+  "name": "张伟",
+  "role": "supporting",
+  "personality": {
+    "traits": [
+      "外向",
+      "勇敢"
+    ],
+    "speaking_style": "幽默风趣"
+  },
+  "background": "林晓的同事，性格外向，喜欢冒险",
+  "memory": null,
+  "relationships": null,
+  "emotions": null,
+  "goals": null,
+  "secrets": null,
+  "arc": null,
+  "current_mood": "平静",
+  "key_relationships": {}
+}

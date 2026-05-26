@@ -1,0 +1,2562 @@
+API Proxy Log - Started 2026-05-25 21:34:35
+
+============================================================
+[2026-05-25 21:36:15] #1 POST /anthropic/v1/messages?beta=true
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 07d60a03-3744-4e80-8409-0cb1de68046d
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: localhost:18238
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 259006
+Body summary:
+{
+  "model": "mimo-v2-pro",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 64,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26983,
+  "top_p": null,
+  "temperature": null,
+  "has_metadata": true,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 21:36:15] #1 Response: 200
+
+============================================================
+[2026-05-25 22:08:02] #1 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 124745
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 21,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:08:02] #1 Response: 200
+
+============================================================
+[2026-05-25 22:08:38] #2 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 124523
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 21,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:08:38] #2 Response: 200
+
+============================================================
+[2026-05-25 22:09:52] #3 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24,structured-outputs-2025-12-15
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 1974
+Body summary:
+{
+  "model": "mimo-v2-tts",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 1,
+  "tools_count": 0,
+  "system_type": "list",
+  "system_length": 1308,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:09:52] #3 Response: 400
+Response body: {"error":{"code":"400","message":"Param Incorrect","param":"messages[0] system role is not allowed for TTS model","type":""}}
+
+============================================================
+[2026-05-25 22:09:52] #4 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 124860
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 23,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:09:52] #4 Response: 200
+
+============================================================
+[2026-05-25 22:09:54] #5 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 125570
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 25,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:09:54] #5 Response: 200
+
+============================================================
+[2026-05-25 22:09:57] #6 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 128489
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 27,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:09:57] #6 Response: 200
+
+============================================================
+[2026-05-25 22:10:01] #7 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 142067
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 29,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:10:01] #7 Response: 200
+
+============================================================
+[2026-05-25 22:10:05] #8 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  x-claude-code-agent-id: a6f15fce8d4f5adc4
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 59339
+Body summary:
+{
+  "model": "deepseek-v4-flash",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 1,
+  "tools_count": 22,
+  "system_type": "list",
+  "system_length": 2823,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:10:05] #8 Response: 400
+Response body: {
+    "error": {
+        "code": "400",
+        "message": "Param Incorrect",
+        "param": "Not supported model deepseek-v4-flash"
+    }
+}
+
+
+============================================================
+[2026-05-25 22:10:05] #9 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 143523
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 31,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:10:05] #9 Response: 200
+
+============================================================
+[2026-05-25 22:10:09] #10 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 145673
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 33,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:10:09] #10 Response: 200
+
+============================================================
+[2026-05-25 22:10:15] #11 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 147529
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 35,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:10:15] #11 Response: 200
+
+============================================================
+[2026-05-25 22:10:17] #12 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  x-claude-code-agent-id: a25ffe0fe7e63b224
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 59208
+Body summary:
+{
+  "model": "deepseek-v4-flash",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 1,
+  "tools_count": 22,
+  "system_type": "list",
+  "system_length": 2823,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:10:17] #12 Response: 400
+Response body: {
+    "error": {
+        "code": "400",
+        "message": "Param Incorrect",
+        "param": "Not supported model deepseek-v4-flash"
+    }
+}
+
+
+============================================================
+[2026-05-25 22:10:17] #13 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 148521
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 37,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:10:17] #13 Response: 200
+
+============================================================
+[2026-05-25 22:10:24] #14 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 151070
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 39,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:10:24] #14 Response: 200
+
+============================================================
+[2026-05-25 22:11:45] #15 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24,structured-outputs-2025-12-15
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 1970
+Body summary:
+{
+  "model": "mimo-v2-tts",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 1,
+  "tools_count": 0,
+  "system_type": "list",
+  "system_length": 1308,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+
+============================================================
+[2026-05-25 22:11:45] #16 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 153354
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 41,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:11:45] #15 Response: 400
+Response body: {"error":{"code":"400","message":"Param Incorrect","param":"messages[0] system role is not allowed for TTS model","type":""}}
+[2026-05-25 22:11:45] #16 Response: 200
+
+============================================================
+[2026-05-25 22:12:48] #17 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24,structured-outputs-2025-12-15
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 2007
+Body summary:
+{
+  "model": "mimo-v2-tts",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 1,
+  "tools_count": 0,
+  "system_type": "list",
+  "system_length": 1308,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+
+============================================================
+[2026-05-25 22:12:48] #18 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 154736
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 43,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:12:48] #17 Response: 400
+Response body: {"error":{"code":"400","message":"Param Incorrect","param":"messages[0] system role is not allowed for TTS model","type":""}}
+[2026-05-25 22:12:48] #18 Response: 200
+
+============================================================
+[2026-05-25 22:12:51] #19 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 161910
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 45,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:12:51] #19 Response: 200
+
+============================================================
+[2026-05-25 22:12:53] #20 POST /anthropic/v1/messages/count_tokens?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,context-management-2025-06-27,token-counting-2024-11-01
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 34078
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": null,
+  "max_tokens": null,
+  "messages_count": 1,
+  "tools_count": 0,
+  "system_type": "NoneType",
+  "system_length": 0,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "tools"
+  ]
+}
+============================================================
+
+[2026-05-25 22:12:53] #20 Response: 404
+Response body: <html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+
+============================================================
+[2026-05-25 22:12:53] #21 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 201661
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 47,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:12:53] #21 Response: 200
+
+============================================================
+[2026-05-25 22:13:02] #22 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 205156
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 49,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:13:02] #22 Response: 200
+
+============================================================
+[2026-05-25 22:13:06] #23 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 207339
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 51,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:13:06] #23 Response: 200
+
+============================================================
+[2026-05-25 22:13:08] #24 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 207893
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 53,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:13:08] #24 Response: 200
+
+============================================================
+[2026-05-25 22:13:16] #25 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  x-claude-code-agent-id: ad5e105e89c50e724
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 59055
+Body summary:
+{
+  "model": "deepseek-v4-flash",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 1,
+  "tools_count": 22,
+  "system_type": "list",
+  "system_length": 2823,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:13:16] #25 Response: 400
+Response body: {
+    "error": {
+        "code": "400",
+        "message": "Param Incorrect",
+        "param": "Not supported model deepseek-v4-flash"
+    }
+}
+
+
+============================================================
+[2026-05-25 22:13:16] #26 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 211135
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 55,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:13:16] #26 Response: 200
+
+============================================================
+[2026-05-25 22:13:21] #27 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 226952
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 57,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:13:21] #27 Response: 200
+
+============================================================
+[2026-05-25 22:14:09] #28 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24,structured-outputs-2025-12-15
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 1933
+Body summary:
+{
+  "model": "mimo-v2-tts",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 1,
+  "tools_count": 0,
+  "system_type": "list",
+  "system_length": 1308,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+
+============================================================
+[2026-05-25 22:14:09] #29 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 229286
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 59,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:14:09] #28 Response: 400
+Response body: {"error":{"code":"400","message":"Param Incorrect","param":"messages[0] system role is not allowed for TTS model","type":""}}
+[2026-05-25 22:14:09] #29 Response: 200
+
+============================================================
+[2026-05-25 22:14:16] #30 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 230444
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 61,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:14:16] #30 Response: 200
+
+============================================================
+[2026-05-25 22:14:19] #31 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 230972
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 63,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:14:19] #31 Response: 200
+
+============================================================
+[2026-05-25 22:14:21] #32 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 231949
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 65,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:14:21] #32 Response: 200
+
+============================================================
+[2026-05-25 22:14:25] #33 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 232458
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 67,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:14:25] #33 Response: 200
+
+============================================================
+[2026-05-25 22:14:28] #34 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 233770
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 69,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:14:28] #34 Response: 200
+
+============================================================
+[2026-05-25 22:14:31] #35 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 234709
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 71,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:14:31] #35 Response: 200
+
+============================================================
+[2026-05-25 22:14:39] #36 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 237176
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 73,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:14:39] #36 Response: 200
+
+============================================================
+[2026-05-25 22:14:50] #37 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 239432
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 75,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:14:50] #37 Response: 200
+
+============================================================
+[2026-05-25 22:14:56] #38 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 243132
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 77,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:14:56] #38 Response: 200
+
+============================================================
+[2026-05-25 22:15:17] #39 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 244799
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 79,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:15:17] #39 Response: 200
+
+============================================================
+[2026-05-25 22:15:21] #40 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 247522
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 81,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:15:21] #40 Response: 200
+
+============================================================
+[2026-05-25 22:15:27] #41 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 248254
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 83,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:15:27] #41 Response: 200
+
+============================================================
+[2026-05-25 22:15:35] #42 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 248839
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 85,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:15:35] #42 Response: 200
+
+============================================================
+[2026-05-25 22:15:37] #43 POST /anthropic/v1/messages/count_tokens?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,context-management-2025-06-27,token-counting-2024-11-01
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 20223
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": null,
+  "max_tokens": null,
+  "messages_count": 1,
+  "tools_count": 0,
+  "system_type": "NoneType",
+  "system_length": 0,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "tools"
+  ]
+}
+============================================================
+
+[2026-05-25 22:15:37] #43 Response: 404
+Response body: <html>
+<head><title>404 Not Found</title></head>
+<body>
+<center><h1>404 Not Found</h1></center>
+<hr><center>openresty</center>
+</body>
+</html>
+
+
+============================================================
+[2026-05-25 22:15:37] #44 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 271919
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 87,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:15:37] #44 Response: 200
+
+============================================================
+[2026-05-25 22:15:49] #45 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 275580
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 89,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:15:49] #45 Response: 200
+
+============================================================
+[2026-05-25 22:15:55] #46 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 278314
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 91,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:15:55] #46 Response: 200
+
+============================================================
+[2026-05-25 22:15:58] #47 POST /anthropic/v1/messages?beta=true
+Host: token-plan-cn.xiaomimimo.com:443
+Headers:
+  Accept: application/json
+  Authorization: Bearer tp-ciwubqt7y67jyynplu4wz7bumhmhmf48626r61ne1d8rutbu
+  Content-Type: application/json
+  User-Agent: claude-cli/2.1.150 (external, cli)
+  X-Claude-Code-Session-Id: 08bb3326-92e2-466b-a3f8-a06e652abeca
+  X-Stainless-Arch: x64
+  X-Stainless-Lang: js
+  X-Stainless-OS: Windows
+  X-Stainless-Package-Version: 0.94.0
+  X-Stainless-Retry-Count: 0
+  X-Stainless-Runtime: node
+  X-Stainless-Runtime-Version: v24.3.0
+  X-Stainless-Timeout: 600
+  anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,redact-thinking-2026-02-12,context-management-2025-06-27,prompt-caching-scope-2026-01-05,effort-2025-11-24
+  anthropic-dangerous-direct-browser-access: true
+  anthropic-version: 2023-06-01
+  x-app: cli
+  Connection: keep-alive
+  Host: token-plan-cn.xiaomimimo.com
+  Accept-Encoding: gzip, deflate, br, zstd
+  Content-Length: 279284
+Body summary:
+{
+  "model": "mimo-v2.5",
+  "stream": true,
+  "max_tokens": 32000,
+  "messages_count": 93,
+  "tools_count": 28,
+  "system_type": "list",
+  "system_length": 26981,
+  "top_p": null,
+  "temperature": null,
+  "keys": [
+    "model",
+    "messages",
+    "system",
+    "tools",
+    "metadata",
+    "max_tokens",
+    "thinking",
+    "context_management",
+    "output_config",
+    "stream"
+  ]
+}
+============================================================
+
+[2026-05-25 22:15:58] #47 Response: 200

@@ -1,0 +1,41 @@
+{
+  "id": "04508cf8ff8c",
+  "name": "林晓",
+  "role": "main",
+  "personality": {
+    "traits": [
+      "聪明",
+      "内向",
+      "好奇"
+    ],
+    "speaking_style": "简洁直接",
+    "values": [
+      "真相",
+      "自由"
+    ],
+    "fears": [
+      "失控"
+    ]
+  },
+  "background": "25岁的天才程序员，性格内向但聪明过人",
+  "memory": {
+    "long_term": [],
+    "short_term": []
+  },
+  "relationships": {},
+  "emotions": {
+    "current": "平静",
+    "intensity": 0.5
+  },
+  "goals": {
+    "long_term": "",
+    "short_term": ""
+  },
+  "secrets": [],
+  "arc": {
+    "phase": "出场",
+    "development": ""
+  },
+  "current_mood": null,
+  "key_relationships": null
+}
